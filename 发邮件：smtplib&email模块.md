@@ -1,1 +1,5 @@
-https://camo.githubusercontent.com/380cd74af3f1fe04c62ca0cf8f8a6c4d14870730/68747470733a2f2f7265732e70616e6461746561636865722e636f6d2f323031392d30322d31382d31372d34382d34362d323031393231383137343834372e706e67
+1. smtplib是一个模块，其中SMTP是一个类，所以调用其中方法时：smtplib.SMTP.XXXX,为了减少代码冗余，直接创造实例，a=smtplib.SMTP(),之后调用方法可以直接 a.XXXX() 例：server = smtplib.SMTP() server.connect(host, port) server.login(username, password) server.sendmail(from_addr, to_addr, msg.as_string()) server.quit()
+
+host为服务器域名，可搜索到，port为端口，默认为25，可搜索到（一般都在POP&IMAP设置中）
+1. username为登录的邮箱地址，password为授权码而非邮箱密码（须通过SMTP设置即密保授权获得）
+1. from_addr:为邮件发送地址=username，to_addr：为邮件收件人地址，msg为邮件内容，字符串类型 '''
